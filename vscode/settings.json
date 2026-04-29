@@ -1,0 +1,51 @@
+{
+  "editor.tabSize": 2,
+  "files.exclude": {
+    "**/.git": true,
+    "**/.svn": true,
+    "**/.hg": true,
+    "**/CVS": true,
+    "**/.DS_Store": true,
+    "**/*.pyc": { "when": "$(basename).py" },
+    "**/__pycache__": true
+  },
+  "emmet.includeLanguages": {
+    "ejs": "html"
+  },
+  "git.confirmSync": false,
+  "editor.wordWrap": "on",
+  "window.zoomLevel": 0,
+  "workbench.editorAssociations": {
+    "*.ipynb": "jupyter-notebook",
+    "git-rebase-todo": "default"
+  },
+  "notebook.cellToolbarLocation": {
+    "default": "right",
+    "jupyter-notebook": "left"
+  },
+  "editor.suggestSelection": "first",
+  "security.workspace.trust.untrustedFiles": "open",
+  "editor.minimap.enabled": false,
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "explorer.confirmDelete": false,
+  "debug.javascript.autoAttachFilter": "disabled",
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "gitlens.launchpad.indicator.enabled": false,
+  "workbench.editor.focusRecentEditorAfterClose": false,
+  "vim.useSystemClipboard": true,
+  "explorer.confirmDragAndDrop": false,
+  "terminal.integrated.scrollback": 1000000,
+  "workbench.colorTheme": "Default Dark Modern",
+  "editor.lineNumbers": "relative",
+  "editor.accessibilitySupport": "off",
+  "git.autofetch": true,
+  "git.openRepositoryInParentFolders": "never",
+  "workbench.editor.restoreViewState": false,
+  "cursor.general.globalCursorIgnoreList": [".env"]
+}
